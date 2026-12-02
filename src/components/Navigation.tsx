@@ -45,7 +45,7 @@ export const Navigation = () => {
         items={[
           { label: 'Home', ariaLabel: 'Go to home page', link: '/', onClick: () => scrollToSection('home') },
           { label: 'Pillars', ariaLabel: 'View our engineering pillars', link: '/#services', onClick: () => scrollToSection('services') },
-          { label: 'Our Works', ariaLabel: 'Explore our works', link: '/works', onClick: navigateToWorks },
+          { label: 'Our Works', ariaLabel: "Works we've done", link: '/works', onClick: navigateToWorks },
           { label: 'Products', ariaLabel: 'Explore our products', link: '/products', onClick: navigateToProducts },
           { label: 'Contact', ariaLabel: 'Get in touch', link: '/#connect', onClick: () => scrollToSection('connect') }
         ]}

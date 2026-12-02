@@ -32,13 +32,13 @@ NeoSparkX (NeoSparkX Technologies) is an independent software and AI product stu
 ## Products (12 Shipped Apps & Tools)
 
 - **Marquee** (Windows Desktop) — All-in-one screen capture, 60-120 FPS recording, PixelSnap-style measurement, color picker, clipboard studio, and offline Windows Media OCR: <https://neosparkx.com/products/marquee>
-- **uWidgets** (Windows Desktop, Pure Rust + Direct2D) — Ultra-lightweight, real-time Liquid Glass desktop widgets (~24 MB RAM, 16 widgets, Microsoft Store `9NDGKTPBF48G`): <https://neosparkx.com/products/uwidgets>
+- **uWidgets** (Windows Desktop, Pure Rust + Direct2D) — Ultra-lightweight, real-time Liquid Glass desktop widgets (~24 MB RAM, 16 widgets, Microsoft Store \`9NDGKTPBF48G\`): <https://neosparkx.com/products/uwidgets>
 - **MarkItDown Companion** (Chrome / Firefox / Edge Extension) — Live Claude & ChatGPT token monitor, prompt cache inspector, and offline session PDF compiler: <https://neosparkx.com/products/markitdown-companion>
-- **MarkItDown** (Web App & Windows Desktop) — Local-first document intelligence engine converting PDF, DOCX, PPTX, emails, images (Tesseract OCR), and audio (FFmpeg) into LLM-ready Markdown (Microsoft Store `9MZ9NJWT1H7F`): <https://neosparkx.com/products/markitdown>
+- **MarkItDown** (Web App & Windows Desktop) — Local-first document intelligence engine converting PDF, DOCX, PPTX, emails, images (Tesseract OCR), and audio (FFmpeg) into LLM-ready Markdown (Microsoft Store \`9MZ9NJWT1H7F\`): <https://neosparkx.com/products/markitdown>
 - **PeerHire** (Web App) — AI-assisted university peer-to-peer talent marketplace: <https://neosparkx.com/products/peerhire>
 - **SocialBlock** (Android) — 100% offline focus shield blocking Reels, Shorts, and algorithmic feeds with sanitized WebViews, local DNS VPN, and Sleep Shield: <https://neosparkx.com/products/socialblock>
 - **Expense Tracker** (Android & Windows Desktop) — 100% offline personal finance & wealth manager with local SQLite storage and zero telemetry: <https://neosparkx.com/products/expense-tracker>
-- **Quick-Pill** (Windows & Linux Desktop, Tauri v2 + Rust) — Dynamic Island companion with WASAPI audio mixer, Drop Shelf, and SMTC media scrubber (v6.1.1, Microsoft Store `9N371MQB4BS7`): <https://neosparkx.com/products/quick-pill>
+- **Quick-Pill** (Windows & Linux Desktop, Tauri v2 + Rust) — Dynamic Island companion with WASAPI audio mixer, Drop Shelf, and SMTC media scrubber (v6.1.1, Microsoft Store \`9N371MQB4BS7\`): <https://neosparkx.com/products/quick-pill>
 - **Ron Bot Mobile** (Android / IoT) — Sub-50ms BLE companion app for the Ron Bot ESP32 desktop AI robot: <https://neosparkx.com/products/ron-bot>
 - **Prevention** (Android) — Privacy-first digital wellness & sobriety shield with local WireGuard DNS VPN and AES-256 encrypted journal: <https://neosparkx.com/products/prevention>
 - **TYVIK Robotics** (Web App) — Hardware pre-order and reservation storefront for the Ron Bot ecosystem: <https://neosparkx.com/products/tyvik-web>

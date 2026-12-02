@@ -90,7 +90,7 @@ export const HeroSection = () => {
             </Button>
             <Button asChild variant="outline" size="lg" className="w-full sm:w-auto rounded-xl px-8 py-6 text-base font-semibold bg-white/[0.04] backdrop-blur-md text-white border-white/15 hover:bg-white/10 hover:border-white/35 hover:text-white hover:scale-105 transition-all">
               <Link to="/works">
-                Explore Our Works<ArrowRight className="ml-2 w-4 h-4" />
+                Works we've done<ArrowRight className="ml-2 w-4 h-4" />
               </Link>
             </Button>
           </div>
