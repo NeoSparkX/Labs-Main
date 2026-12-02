@@ -48,7 +48,7 @@ NeoSparkX (NeoSparkX Technologies) is an independent software and AI product stu
 
 ## Works & Engineering Case Studies
 
-Browse all 22 production case studies at: <https://neosparkx.com/works>
+Browse all 23 production case studies at: <https://neosparkx.com/works>
 
 ---
 

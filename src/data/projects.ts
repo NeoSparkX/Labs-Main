@@ -858,6 +858,129 @@ export const projects: Project[] = [
         tags: ["Mental Health", "Spiritual Recovery", "VPN Blocking", "Open Source"]
     },
     {
+        slug: "mudilagbe",
+        title: "Mudi Lagbe",
+        category: "Mobile App / Web App",
+        description: "An all-in-one grocery, pharmacy, and daily essentials delivery platform for Bangladesh — spanning Flutter Customer & Delivery Man apps, a Laravel 12 + Reverb real-time backend, and a Vue 3 admin & web hub.",
+        gradient: "from-orange-500/20 to-emerald-500/20",
+        role: "Full-Stack Integration, Flutter UI/UX Engineering, Cloud & Firebase Architecture, Play Store Release Engineering",
+        techStack: [
+            "Flutter (Dart 3.10)",
+            "BLoC / Hydrated BLoC",
+            "GoRouter",
+            "Laravel 12 (PHP 8.2+)",
+            "Laravel Reverb (WebSockets)",
+            "Vue 3 & Inertia.js",
+            "Tailwind CSS v4",
+            "Firebase (FCM, Auth, Crashlytics, Analytics)",
+            "Google Maps Platform (5 APIs)",
+            "JWT Auth",
+            "SSLCommerz / bKash / Nagad",
+            "Flutter Secure Storage"
+        ],
+        status: "Live on Google Play (v4.2.0)",
+        platform: "Android (Customer & Delivery Man Apps) · Web & Admin Panel (Laravel)",
+        images: [
+            "/projects/mudilagbe/01-home-grocery.jpg",
+            "/projects/mudilagbe/02-product-detail.jpg",
+            "/projects/mudilagbe/03-categories-catalog.jpg",
+            "/projects/mudilagbe/04-account-wallet.jpg",
+            "/projects/mudilagbe/05-cart-checkout.jpg"
+        ],
+        overview: "Mudi Lagbe (mudilagbe.com) is a full-stack quick-commerce and daily essentials delivery ecosystem engineered for Bangladesh, uniting online grocery shopping, pharmacy/prescription ordering, and food delivery under one cohesive platform. NeoSparkX took the raw multi-app DayOneMart v3.0 foundation and executed complete end-to-end technical integration, brand engineering, mobile UI/UX refactoring, cloud configuration, and Google Play production deployment across three interconnected surfaces: the Flutter Customer App (com.mudilagbe.customer), the Flutter Delivery Man App (com.mudilagbe.deliveryman), and the Laravel 12 + Vue 3 / Inertia.js Admin Panel & Storefront. Beyond wiring Firebase Cloud Messaging, Google Maps geocoding & route tracking, Laravel Reverb real-time WebSockets, and Bangladesh-localized BDT (৳) & +880 OTP flows, NeoSparkX resolved deep layout, geocoding crash, and Play Store policy blockers to deliver a polished, crash-resilient consumer launch.",
+        problem: [
+            "Unconfigured Multi-App Foundation: The raw platform package arrived with demo data, placeholder package IDs, generic styling, disconnected mobile-to-backend endpoints, and zero third-party cloud, map, or push integrations.",
+            "Mobile UI Friction & Layout Defects: The home top bar suffered a 51px horizontal overflow on smaller viewports, heavy solid-orange headers clashed with system status bar icons in light/dark modes, 3-module tabs sat unevenly aligned, and banner shimmers shifted layout on load.",
+            "Reverse-Geocoding Crashes & Auth Edge Cases: When Google Maps API calls failed or hit backend rate limits, Laravel's rate limiter returned boolean true instead of null — crashing Flutter's JSON deserializer during address pin dragging. Phone inputs also lacked Bangladesh (+880) defaults and suffered duplicate dial-code prefixes.",
+            "Google Play Store Compliance & Policy Blockers: Default SDK placeholders triggered automated Play Console scanner rejections, sensitive account actions (Delete Account / Change Password) were buried in overflow menus, broad Android media permissions violated User Data policies, and notification icons rendered with excessive adaptive padding."
+        ],
+        solution: [
+            "Unified Multi-Platform Rebranding & Theme Architecture: Migrated package identities to com.mudilagbe.customer and com.mudilagbe.deliveryman, generated full adaptive launcher icon suites, and synchronized Mudi Lagbe's signature #F57C00 Orange and #0B5D3B Forest Green palette across both Flutter apps, Laravel seeders, and Vue 3 storefront assets.",
+            "Deep Flutter UI/UX & BLoC Refactoring: Replaced heavy orange headers with crisp adaptive card surfaces and dynamic SystemUiOverlayStyle contrast, eliminated the 51px top-bar overflow with Expanded/Flexible hub selectors, built an infinite 4-second auto-sliding PageView.builder banner carousel with geometry-matched shimmers, and switched category/variation chips to minimal tonal pills.",
+            "Crash-Resilient Geocoding & Strict Bangladesh OTP Auth: Patched the backend GoogleMapsApi.php trait and added Dart client payload sanitization so map pin placement degrades gracefully without blocking toasts. Streamlined login to passwordless OTP with smart email detection, automatic +880 normalization, and PopScope-guarded forced profile completion for new accounts.",
+            "Production Cloud, Real-Time Dispatch & Play Store Pipeline: Provisioned Firebase (FCM service accounts, Phone Auth, Crashlytics, Analytics), restricted 5-API Google Maps keys on GCP, configured Laravel Reverb WebSockets over HTTPS/443, created zero-padding monochrome Android status bar vectors, exposed compliant account deletion & privacy policy links, and compiled signed release AABs for Google Play."
+        ],
+        keyFeatures: [
+            {
+                title: "Multi-Module Daily Commerce",
+                items: [
+                    "Three evenly distributed commerce verticals — Grocery, Pharmacy (with prescription upload), and Food — inside one unified customer app",
+                    "Full-width landscape hero banners with continuous auto-play carousel and touch-interrupt timer control",
+                    "Voice search (speech-to-text), category browsing, product variations, wishlist, and multi-module cart management with BDT (৳) pricing"
+                ]
+            },
+            {
+                title: "Real-Time Dispatch & Delivery Man App",
+                items: [
+                    "Dedicated Flutter Delivery Man companion app (com.mudilagbe.deliveryman) synced live with Laravel Reverb WebSockets",
+                    "Google Maps Platform integration across 5 APIs (Android/iOS SDK, Places, Directions, Geocoding) for hub coverage, address picking, and turn-by-turn routing",
+                    "Crash-guarded reverse geocoding across both Laravel and Flutter Address BLoC so pin dragging never fails on API throttling"
+                ]
+            },
+            {
+                title: "Bangladesh-First OTP & Account Lifecycle",
+                items: [
+                    "Streamlined passwordless OTP login defaulting to Bangladesh (+880) with smart auto-detection for email addresses and duplicate dial-code stripping",
+                    "Forced profile completion flow using PopScope and GoRouter hooks ensuring every new customer completes name, email, and phone before ordering",
+                    "Google, Facebook, and Apple Sign-In support backed by encrypted Flutter Secure Storage session tokens"
+                ]
+            },
+            {
+                title: "Wallet, Loyalty Points & Customer Care",
+                items: [
+                    "Redesigned Account Dashboard featuring high-contrast tonal stat cards for Wallet balance, Loyalty Points, and Order counts",
+                    "Coupon engine, out-of-stock substitution instructions, downloadable HTML-to-PDF invoices, and in-app support chat with file attachments",
+                    "Firebase Cloud Messaging push alerts with crisp 24dp monochrome Android status-bar icons (shopping bag for customers, bell for riders)"
+                ]
+            },
+            {
+                title: "Laravel 12 Admin & Vue 3 Storefront",
+                items: [
+                    "Laravel 12 backend with JWT authentication, Google 2FA admin security, Octane/Reverb real-time broadcasting, and Sentry diagnostics",
+                    "Vue 3 + Inertia.js + Tailwind CSS v4 admin panel and web storefront pre-themed to Mudi Lagbe's orange-and-green brand tokens",
+                    "Local Bangladesh payment & SMS gateway readiness (SSLCommerz, bKash, Nagad, Alphanet SMS) with live transaction verification"
+                ]
+            },
+            {
+                title: "Google Play Policy & Release Hardening",
+                items: [
+                    "Prominent OutlinedButton CTAs for Change Password and Delete Account directly inside Edit Profile across both apps",
+                    "Stripped broad Android media permissions in favor of the OS Photo & File Picker, plus wired in-app Privacy Policy links",
+                    "Production signing keystores, FlutterFire CLI platform configs, and Google Play Console organization release management"
+                ]
+            }
+        ],
+        designPhilosophy: [
+            "Warm Local Brand Identity: Paired vibrant Grocery Orange (#F57C00) with fresh Forest Green (#0B5D3B) across Flutter light/dark themes, Vue stylesheets, and SVG markers for immediate brand recall.",
+            "Clean Surface Hierarchy over Heavy Color Blocks: Replaced dated solid-orange AppBars and dark charcoal onboarding sheets with crisp white/card-toned surfaces, adaptive status-bar icons, and subtle 8%-alpha tonal selection pills.",
+            "Zero Layout Shift Engineering: Rebuilt loading shimmers to mirror exact PageView viewportFraction geometry so loaded banners snap seamlessly into place without visual jitter.",
+            "Accessible Bilingual Experience: Designed typography, spacing, and currency formatting (৳) to harmonize Bangla product copy and English interface labels cleanly across compact and large Android displays."
+        ],
+        technicalHighlights: [
+            "Dual Flutter 3.10 Codebases (BLoC + Hydrated BLoC + GoRouter + GetIt/Injectable): Clean feature-first architecture with reactive state persistence, localized .arb strings, and cached image pipelines.",
+            "Laravel 12 + Reverb Real-Time Stack: Production-tuned PHP 8.2+ API with JWT auth, database queues, HTTPS/443 Reverb WebSockets, and Inertia.js + Vue 3 admin tooling.",
+            "Full-Stack Geocoding Fault Tolerance: Coordinated backend fix in GoogleMapsApi.php paired with Flutter AddressService sanitization to eliminate bool-to-Map type-cast crashes under rate limits.",
+            "Automated Phone & Country Code Normalization: Custom parser stripping duplicate country prefixes (+880+880 / +1+880) and leading subscriber zeros for reliable cross-operator Bangladesh SMS OTP delivery.",
+            "Google Play Production Pipeline: Custom Android vector drawables (@drawable/ic_notification), restricted SHA-1 GCP API credentials, scrubbed SDK placeholders, and signed release .aab builds."
+        ],
+        outcome: [
+            "Live on Google Play Store: Successfully published Mudi Lagbe: Online Grocery (com.mudilagbe.customer) under Mudi Lagbe's official Google Play Console account.",
+            "Unified 3-Surface Production Ecosystem: Delivered synchronized Customer App, Delivery Man App, and Laravel 12 Admin/Web backend operating under mudilagbe.com.",
+            "Zero-Crash Mobile Polish: Resolved home overflow bugs, reverse-geocoding crashes, phone prefix glitches, and dark-mode visibility defects across 17 documented mobile engineering milestones.",
+            "Complete Operational Handover: Delivered production keystores, Firebase/GCP credentials, VPS & Laravel deployment runbooks, and 3-month technical support readiness."
+        ],
+        whyDifferent: [
+            "3-in-1 Grocery, Pharmacy & Food",
+            "Real-Time Reverb Dispatch",
+            "Built for Bangladesh (+880 & BDT ৳)",
+            "Play Store Hardened Release"
+        ],
+        metrics: { Apps: "2 Flutter + Web", Modules: "3 Verticals", Industries: "Quick Commerce · Grocery · Logistics" },
+        liveUrl: "https://mudilagbe.com/",
+        playStoreUrl: "https://play.google.com/store/apps/details?id=com.mudilagbe.customer",
+        tags: ["Quick Commerce", "Flutter & Laravel", "Google Play Live"]
+    },
+    {
         slug: "jilani-home",
         title: "Jilani Home",
         category: "Web App",
@@ -988,7 +1111,7 @@ export const projects: Project[] = [
             "Integrated Security Sentinel"
         ],
         metrics: { PriceRange: "BDT 20K+", Duration: "2 Months", Industries: "Real Estate · P2P Marketplace · PropTech" },
-        liveUrl: "https://jilanihome.vercel.app/",
+        liveUrl: "https://jilanihome.com/",
         tags: ["PropTech", "P2P Marketplace", "Next.js 15"]
     },
     {

@@ -13,7 +13,7 @@
 
 - [Home](https://neosparkx.com/): Company overview, flagship products, engineering pillars, founding team, and contact.
 - [Products Store](https://neosparkx.com/products): Showcase of all 12 shipped desktop, web, mobile, and browser extension products.
-- [Engineering Works & Case Studies](https://neosparkx.com/works): Deep-dive engineering case studies across 22 projects.
+- [Engineering Works & Case Studies](https://neosparkx.com/works): Deep-dive engineering case studies across 23 projects.
 - [Privacy Policy & Terms](https://neosparkx.com/privacy): Legal hub and app-specific privacy policies.
 
 ## Shipped Products (12)
@@ -31,7 +31,7 @@
 - [Lamppost](https://neosparkx.com/products/lamppost) (Android, v4.0.0, Live): Local-first Android reader for PDF, Markdown, and Word documents
 - [SocialBlock](https://neosparkx.com/products/socialblock) (Android, v3.0.1, Live): Block Reels, Shorts & distracting apps. 100% offline focus & sleep shield
 
-## Engineering Case Studies (22)
+## Engineering Case Studies (23)
 
 - [Marquee Screen Studio](https://neosparkx.com/works/marquee) (Desktop App): The fluid, all-in-one screen capture, recording, measurement & clipboard studio engineered natively for Windows 10 & 11 with iOS 26 Liquid Glass UI.
 - [uWidgets (Rust Edition)](https://neosparkx.com/works/uwidgets) (Desktop App): Ultra-lightweight, real-time Liquid Glass desktop widgets for Windows 10 & 11 — rebuilt from the ground up in pure Rust, Win32, Direct2D, and DirectComposition.
@@ -42,6 +42,7 @@
 - [MarkItDown Companion (Chrome Extension)](https://neosparkx.com/works/markitdown-companion) (Automation): A browser companion to sync markdown files, track real-time AI token usage, and locally export conversations from Claude, ChatGPT, Gemini, DeepSeek, and Grok.
 - [PERSONAL BRAIN TRAINER (Business Site Template)](https://neosparkx.com/works/personal-brain-trainer) (Web App): A modern, dark glassmorphism themed portfolio for a creative SaaS agency.
 - [Prevention](https://neosparkx.com/works/prevention) (Mobile App): A privacy-first, security-hardened Islamic mobile app for overcoming pornography addiction.
+- [Mudi Lagbe](https://neosparkx.com/works/mudilagbe) (Mobile App / Web App): An all-in-one grocery, pharmacy, and daily essentials delivery platform for Bangladesh — spanning Flutter Customer & Delivery Man apps, a Laravel 12 + Reverb real-time backend, and a Vue 3 admin & web hub.
 - [Jilani Home](https://neosparkx.com/works/jilani-home) (Web App): A premium, high-performance real estate marketplace designed to connect users directly with verified office spaces, event halls, and residential properties.
 - [Expense Tracker](https://neosparkx.com/works/expense-tracker) (Mobile & Desktop App): A premium offline-first personal finance and expense tracking application available on Android and Windows Desktop.
 - [Lamppost](https://neosparkx.com/works/lamppost) (Mobile App): A local-first, privacy-focused Android document reader for PDF, Markdown, text, and Word documents.

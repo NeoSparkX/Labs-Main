@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://neosparkx.com/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,25 +13,25 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://neosparkx.com/products</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://neosparkx.com/privacy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://neosparkx.com/works/marquee</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/uwidgets</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/quick-pill</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -105,7 +105,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/interactive-futuristic</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/interactive-portfolio</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -153,7 +153,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/markitdown</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -179,7 +179,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/markitdown-companion</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -205,7 +205,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/personal-brain-trainer</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -227,7 +227,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/prevention</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -252,8 +252,34 @@
     </image:image>
   </url>
   <url>
+    <loc>https://neosparkx.com/works/mudilagbe</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://neosparkx.com/projects/mudilagbe/01-home-grocery.jpg</image:loc>
+      <image:title>Mudi Lagbe — Screenshot 1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://neosparkx.com/projects/mudilagbe/02-product-detail.jpg</image:loc>
+      <image:title>Mudi Lagbe — Screenshot 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://neosparkx.com/projects/mudilagbe/03-categories-catalog.jpg</image:loc>
+      <image:title>Mudi Lagbe — Screenshot 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://neosparkx.com/projects/mudilagbe/04-account-wallet.jpg</image:loc>
+      <image:title>Mudi Lagbe — Screenshot 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://neosparkx.com/projects/mudilagbe/05-cart-checkout.jpg</image:loc>
+      <image:title>Mudi Lagbe — Screenshot 5</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://neosparkx.com/works/jilani-home</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -279,7 +305,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/expense-tracker</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -305,7 +331,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/lamppost</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -331,7 +357,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/ron-bot</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -357,7 +383,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/tyvik-web</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -383,7 +409,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/peerhire</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -405,7 +431,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/enterprise-analytics-dashboard</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -431,7 +457,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/uhfc-sports-complex</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -457,7 +483,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/north-king</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -483,7 +509,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/carewell-dental</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -509,7 +535,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/nexus-commerce</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -535,7 +561,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/plumber-template</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -557,7 +583,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/works/ui-anatomy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -579,7 +605,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/marquee</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -601,7 +627,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/uwidgets</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -623,7 +649,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/markitdown-companion</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -645,7 +671,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/markitdown</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -667,7 +693,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/peerhire</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -689,7 +715,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/expense-tracker</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -711,7 +737,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/quick-pill</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -733,7 +759,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/ron-bot</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -755,7 +781,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/prevention</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -777,7 +803,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/tyvik-web</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -799,7 +825,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/lamppost</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -825,7 +851,7 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/socialblock</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -851,37 +877,37 @@
   </url>
   <url>
     <loc>https://neosparkx.com/products/expense-tracker/privacy-policy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://neosparkx.com/products/lamppost/privacy-policy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://neosparkx.com/products/ron-bot/privacy-policy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://neosparkx.com/products/prevention/privacy-policy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://neosparkx.com/products/mudilagbe/privacy-policy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://neosparkx.com/products/socialblock/privacy-policy</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

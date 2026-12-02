@@ -125,7 +125,7 @@ const ProjectDetail = () => {
         );
     }
 
-    const isMobileApp = project.category === "Mobile App" || (project.platform?.toLowerCase().includes("android") && !project.platform?.toLowerCase().includes("web"));
+    const isMobileApp = project.category.includes("Mobile App") || (project.platform?.toLowerCase().includes("android") && !project.platform?.toLowerCase().includes("web"));
 
     // Animation variants
     const container = {

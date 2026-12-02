@@ -265,7 +265,7 @@
 
 ---
 
-## Engineering Works & Case Studies (22 Projects)
+## Engineering Works & Case Studies (23 Projects)
 
 ### Marquee Screen Studio
 - **URL**: https://neosparkx.com/works/marquee
@@ -329,6 +329,13 @@
 - **Summary**: A privacy-first, security-hardened Islamic mobile app for overcoming pornography addiction.
 - **Overview**: Prevention is a privacy-first, security-hardened Android application designed to help Muslims overcome pornography addiction. Unlike standard generic blocking or habit-tracking apps, Prevention builds a holistic recovery ecosystem. It blends technical safeguards (DNS-based VPN content blocking), behavioral accountability (daily check-ins and streak logs), spiritual motivation (Islamic teachings, Quran, Hadith, and supplications), and a reflective relapse flow. Built with security in mind, the platform uses enterprise-grade database rate limiting, device-fingerprinted offline sync validation, and tamper-resistant native features to ensure the user's path to sobriety remains secure, private, and consistent.
 - **Tech Stack**: Flutter, Dart, Kotlin, Supabase, PostgreSQL, Android VpnService
+
+### Mudi Lagbe
+- **URL**: https://neosparkx.com/works/mudilagbe
+- **Category**: Mobile App / Web App | **Platform**: Android (Customer & Delivery Man Apps) · Web & Admin Panel (Laravel) | **Role**: Full-Stack Integration, Flutter UI/UX Engineering, Cloud & Firebase Architecture, Play Store Release Engineering
+- **Summary**: An all-in-one grocery, pharmacy, and daily essentials delivery platform for Bangladesh — spanning Flutter Customer & Delivery Man apps, a Laravel 12 + Reverb real-time backend, and a Vue 3 admin & web hub.
+- **Overview**: Mudi Lagbe (mudilagbe.com) is a full-stack quick-commerce and daily essentials delivery ecosystem engineered for Bangladesh, uniting online grocery shopping, pharmacy/prescription ordering, and food delivery under one cohesive platform. NeoSparkX took the raw multi-app DayOneMart v3.0 foundation and executed complete end-to-end technical integration, brand engineering, mobile UI/UX refactoring, cloud configuration, and Google Play production deployment across three interconnected surfaces: the Flutter Customer App (com.mudilagbe.customer), the Flutter Delivery Man App (com.mudilagbe.deliveryman), and the Laravel 12 + Vue 3 / Inertia.js Admin Panel & Storefront. Beyond wiring Firebase Cloud Messaging, Google Maps geocoding & route tracking, Laravel Reverb real-time WebSockets, and Bangladesh-localized BDT (৳) & +880 OTP flows, NeoSparkX resolved deep layout, geocoding crash, and Play Store policy blockers to deliver a polished, crash-resilient consumer launch.
+- **Tech Stack**: Flutter (Dart 3.10), BLoC / Hydrated BLoC, GoRouter, Laravel 12 (PHP 8.2+), Laravel Reverb (WebSockets), Vue 3 & Inertia.js, Tailwind CSS v4, Firebase (FCM, Auth, Crashlytics, Analytics), Google Maps Platform (5 APIs), JWT Auth, SSLCommerz / bKash / Nagad, Flutter Secure Storage
 
 ### Jilani Home
 - **URL**: https://neosparkx.com/works/jilani-home

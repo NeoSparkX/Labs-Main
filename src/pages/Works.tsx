@@ -142,7 +142,7 @@ const Works = () => {
     <div className="min-h-screen bg-background text-foreground">
       <SEO
         title="Portfolio & Case Studies | NeoSparkX Engineering Works"
-        description="Explore 22+ production-grade desktop utilities, web platforms, Android apps, AI tools, and digital experiences engineered by NeoSparkX."
+        description="Explore 23+ production-grade desktop utilities, web platforms, Android apps, AI tools, and digital experiences engineered by NeoSparkX."
         keywords="NeoSparkX portfolio, software case studies, desktop apps, web applications, Android apps, AI tools, software engineering"
       />
       <Navigation />

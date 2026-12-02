@@ -551,7 +551,13 @@ for (const project of projects) {
     publisher: organizationRef,
     ...(isSoftware ? { operatingSystem: project.platform } : {}),
     ...(isSoftware && project.category ? { applicationCategory: project.category } : {}),
-    ...(project.liveUrl ? { sameAs: project.liveUrl } : {}),
+    ...(project.liveUrl && project.playStoreUrl
+      ? { sameAs: [project.liveUrl, project.playStoreUrl], downloadUrl: project.playStoreUrl }
+      : project.liveUrl
+        ? { sameAs: project.liveUrl }
+        : project.playStoreUrl
+          ? { sameAs: project.playStoreUrl, downloadUrl: project.playStoreUrl }
+          : {}),
     keywords: (project.techStack || []).join(", "),
   };
 

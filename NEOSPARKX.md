@@ -401,7 +401,17 @@ Beyond their flagship consumer products, NeoSparkX has engineered an extensive p
 - **The Problem:** Property seekers in developing markets encounter high broker commissions, unverified listings, fake photos  and a complete absence of direct host communication.
 - **The Solution:** A modern, bento-box glassmorphic real estate marketplace connecting buyers and renters directly with verified commercial office spaces, residential apartments  and event halls across Bangladesh.
 - **Key Features:** Direct host connectivity, BDT (৳) financial handling, multi-image upload to AWS S3, interactive property saved gallery  and comprehensive administrative analytics dashboard.
-- **Live Link:** [https://jilanihome.vercel.app/](https://jilanihome.vercel.app/)
+- **Live Link:** [https://jilanihome.com/](https://jilanihome.com/)
+
+---
+
+### 6.3b Mudi Lagbe Quick-Commerce Ecosystem (Client Work)
+- **Category:** Mobile App / Web App (Quick Commerce & Delivery Logistics)
+- **Role:** Full-Stack Integration, Flutter UI/UX Engineering, Cloud & Firebase Architecture, Play Store Release Engineering
+- **Tech Stack:** Flutter (Dart 3.10), BLoC / Hydrated BLoC, GoRouter, Laravel 12, Laravel Reverb (WebSockets), Vue 3 & Inertia.js, Tailwind CSS v4, Firebase (FCM, Auth, Crashlytics, Analytics), Google Maps Platform (5 APIs), SSLCommerz / bKash / Nagad
+- **The Problem:** Unconfigured multi-app e-commerce stack with demo branding, mobile layout overflows, reverse-geocoding rate-limit crashes, missing Bangladesh `+880` OTP normalization, and Google Play compliance blockers.
+- **The Solution:** Rebranded and engineered the complete 3-surface ecosystem (`com.mudilagbe.customer`, `com.mudilagbe.deliveryman`, and `mudilagbe.com` Laravel 12 + Vue 3 backend), refactored 17+ mobile UI/UX and BLoC flows, patched geocoding fault tolerance, wired Firebase & Google Maps 5-API credentials, and published the signed release bundle to Google Play.
+- **Live Links:** [https://mudilagbe.com/](https://mudilagbe.com/) · [Google Play Store](https://play.google.com/store/apps/details?id=com.mudilagbe.customer) · [Case Study](https://neosparkx.com/works/mudilagbe)
 
 ---
 
